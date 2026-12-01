@@ -1,0 +1,22 @@
+metric,value
+weekly_frequency,W-MON
+week_start_day,Monday
+week_end_day,Sunday
+bin_closed,left
+bin_label,left
+n_observations,260
+first_week,2021-01-04
+last_week,2025-12-22
+last_week_end_date,2025-12-28
+source_max_date,2025-12-24
+zero_borrow_weeks,27
+first_week_is_full,True
+last_week_is_partial,True
+timezone_assumption,"date-only, timezone-naive (source has no tz info)"
+raw_rows,31519
+fully_empty_rows_removed,10
+exact_duplicate_instances_after_empty_removal,41
+exact_duplicate_redundant_rows_removed,41
+cleaned_transaction_rows,31468
+candidate_key_duplicate_rows_preserved,56
+generated_at,2026-12-01T02:38:05

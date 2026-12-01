@@ -1,0 +1,10 @@
+metric,value
+total_rows,31519
+parsed_valid,31509
+unparseable_or_missing,10
+min_borrow_date,2021-01-04 00:00:00
+max_borrow_date,2025-12-24 00:00:00
+before_lower_bound,0
+future_vs_audit_run,0
+audit_run_date,2026-12-01 00:00:00
+return_before_borrow,0

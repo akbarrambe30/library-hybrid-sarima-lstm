@@ -1,0 +1,10 @@
+metric,value
+spike_start,2023-07-01
+spike_end,2023-07-31
+spike_rows,8167
+share_of_all_rows,0.259113550556807
+peak_day,2023-07-10
+peak_day_transactions,813
+peak_week,2023-07-10
+peak_week_transactions,3252
+renewal_max_gap_days,14

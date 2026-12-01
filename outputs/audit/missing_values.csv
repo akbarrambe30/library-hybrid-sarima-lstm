@@ -1,0 +1,9 @@
+column,missing,missing_pct,empty_strings
+member_name,10,0.0317,0
+member_id,10,0.0317,0
+member_type,10,0.0317,0
+copy_code,10,0.0317,0
+biblio_id,10,0.0317,0
+book_title,10,0.0317,0
+borrow_date_raw,10,0.0317,0
+return_date_raw,10,0.0317,0

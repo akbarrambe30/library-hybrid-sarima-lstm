@@ -1,0 +1,5 @@
+check,row_count
+full_duplicate_row_instances,50
+full_duplicate_rows_involved,88
+transaction_key_candidate_rows_involved,140
+redundant_rows_if_key_deduplicated_keep_first,62

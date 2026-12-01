@@ -1,0 +1,9 @@
+original_column,column,pandas_dtype,python_types_in_column,internal_column
+member_name,member_name,str,str,member_name
+member_id,member_id,float64,float,member_id
+member_type_name,member_type,str,str,member_type
+kode_exampler,copy_code,object,"int, str",copy_code
+biblio_id,biblio_id,float64,float,biblio_id
+judulBuku,book_title,str,str,book_title
+tanggalPeminjamana,borrow_date_raw,str,str,borrow_date_raw
+tanggalPengembalian,return_date_raw,str,str,return_date_raw

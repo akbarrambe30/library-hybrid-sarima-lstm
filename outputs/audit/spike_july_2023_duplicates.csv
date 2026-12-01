@@ -1,0 +1,5 @@
+metric,value
+spike_rows,8167
+exact_duplicate_rows,1
+candidate_key_rows_involved,2
+candidate_key_redundant_if_dropped,1
